@@ -1,3 +1,6 @@
+let humanScore = 0;
+let computerScore = 0;
+
 //What the computer plays. It will be random
 function getComputerChoice() {
     setNo = Math.floor(Math.random() * 3);
@@ -20,9 +23,6 @@ function getHumanChoice() {
 
 //Simulate a single round
 function playRound(humanChoice, computerChoice) {
-    let humanScore = 0;
-    let computerScore = 0;
-
     if (humanChoice == "rock") {
         if (computerChoice == "rock") {
             console.log("It is a draw");
